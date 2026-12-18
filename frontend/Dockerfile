@@ -1,5 +1,5 @@
 # Stage 1: build the React app with Vite
-FROM node:20-alpine AS build
+FROM --platform=$BUILDPLATFORM node:20-alpine AS build
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
