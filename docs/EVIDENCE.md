@@ -1,6 +1,6 @@
 # Evidence checklist
 
-Screenshots go in `docs/screenshots/` (file names are suggestions). Tick when saved.
+Screenshots are submitted with the PDF report on Moodle and are not committed to this repository. This is the list of evidence they cover.
 
 ## Q1
 - [ ] `q1-docker-hub-backend.png`, `q1-docker-hub-frontend.png`: Docker Hub repo pages with the 1.0.0 tag

@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Name | **<YOUR NAME>** |
-| University roll number | **<YOUR ROLL NUMBER>** |
+| Name | **Angelina** |
+| University roll number | **202401100300041** (CSE(AI), Section A) |
 | Fork | https://github.com/Angelina78-lang/SSED-ESE-Set-A |
 | Pull request | <PR URL, added after the PR is created> |
 | Backend image | https://hub.docker.com/r/angelina78/bookstore-backend (`angelina78/bookstore-backend:1.0.0`) |
@@ -96,7 +96,7 @@ Grafana-managed rule in folder `Bookstore`, group `bookstore-1m`, evaluated ever
 - Controlled test: scale PostgreSQL to 0 (`kubectl scale deploy/postgres -n bookstore --replicas=0`), send requests to `/api/books` (they return HTTP 500), watch the rule go Pending then Firing, then restore with `--replicas=1`.
 
 ## Evidence checklist
-See `docs/EVIDENCE.md`. Screenshots are stored in `docs/screenshots/`.
+See `docs/EVIDENCE.md`. The screenshots and the PDF report are submitted separately on Moodle (not stored in this repository).
 
 ---
 
